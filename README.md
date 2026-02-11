@@ -1,5 +1,6 @@
 # Customer Purchase Probability Analysis
-
+Notebook Link:https://www.kaggle.com/code/surajtheanalyst/customer-purchase-behavior-analysis
+Dataset Link:https://www.kaggle.com/datasets/carrie1/ecommerce-data
 ## Objective
 To apply probability theory to understand customer purchasing behavior using real transactional e-commerce data.
 
